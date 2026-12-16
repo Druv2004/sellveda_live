@@ -1,0 +1,805 @@
+{
+  "SiteSettings": [
+    {
+      "email": "thesellveda@gmail.com",
+      "linkedin": "https://www.linkedin.com/company/sellveda/",
+      "seo_description": "Integrated digital agency specializing in marketplace management, software development, digital marketing and graphic designing.",
+      "name": "SELLVEDA"
+    }
+  ],
+  "Navigation": [
+    {
+      "label": "Home",
+      "link": "/",
+      "sort_order": 1
+    },
+    {
+      "label": "About",
+      "link": "/about/",
+      "sort_order": 2
+    },
+    {
+      "label": "Services",
+      "link": "/services/",
+      "sort_order": 3
+    },
+    {
+      "label": "Industries",
+      "link": "/industries/",
+      "sort_order": 4
+    },
+    {
+      "label": "Our Work",
+      "link": "/projects/",
+      "sort_order": 5
+    },
+    {
+      "label": "Insights",
+      "link": "/insights/",
+      "sort_order": 6
+    },
+    {
+      "label": "Contact",
+      "link": "/contact/",
+      "sort_order": 7
+    }
+  ],
+  "Page": [
+    {
+      "key": "home",
+      "eyebrow": "Your complete digital growth partner",
+      "title": "We build, market & scale brands",
+      "accent": "that sell.",
+      "description": "Marketplace management, software development, digital marketing and graphic designing — four specialist capabilities, one integrated approach to sustainable growth.",
+      "image_source": "",
+      "dark": false,
+      "button_text": "Start a project",
+      "button_link": "/contact/",
+      "secondary_text": "Explore our work",
+      "secondary_link": "/projects/",
+      "tags": "Strategy-led\nCreative execution\nResults-focused"
+    },
+    {
+      "key": "about",
+      "eyebrow": "About Sellveda",
+      "title": "Four disciplines.",
+      "accent": "One shared vision.",
+      "description": "Sellveda is an integrated digital agency bringing together marketplace management, software development, digital marketing and graphic designing to help businesses build, market and scale.",
+      "image_source": "https://images.pexels.com/photos/9301312/pexels-photo-9301312.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "dark": false,
+      "button_text": "Explore our capabilities",
+      "button_link": "/services/",
+      "secondary_text": "",
+      "secondary_link": "",
+      "tags": ""
+    },
+    {
+      "key": "services",
+      "eyebrow": "01 / Capabilities",
+      "title": "Four capabilities.",
+      "accent": "One growth partner.",
+      "description": "Marketplace management, software development, digital marketing and graphic designing. Each is a dedicated specialist service, available independently or as part of an integrated growth plan.",
+      "image_source": "https://images.pexels.com/photos/4342129/pexels-photo-4342129.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "dark": true,
+      "button_text": "Discuss your growth",
+      "button_link": "/contact/",
+      "secondary_text": "",
+      "secondary_link": "",
+      "tags": ""
+    },
+    {
+      "key": "industries",
+      "eyebrow": "Industry expertise",
+      "title": "Different categories.",
+      "accent": "One growth mindset.",
+      "description": "Cross-category experience across diverse eCommerce business models and product segments.",
+      "image_source": "https://images.pexels.com/photos/7289724/pexels-photo-7289724.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "dark": false,
+      "button_text": "Discuss your brand",
+      "button_link": "/contact/",
+      "secondary_text": "",
+      "secondary_link": "",
+      "tags": ""
+    },
+    {
+      "key": "projects",
+      "eyebrow": "Selected work",
+      "title": "Work that",
+      "accent": "moves brands.",
+      "description": "Explore selected work built around real business needs across our digital capabilities.",
+      "image_source": "https://images.pexels.com/photos/26150604/pexels-photo-26150604.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "dark": true,
+      "button_text": "",
+      "button_link": "",
+      "secondary_text": "",
+      "secondary_link": "",
+      "tags": ""
+    },
+    {
+      "key": "insights",
+      "eyebrow": "Sellveda insights",
+      "title": "Ideas for",
+      "accent": "digital growth.",
+      "description": "Practical thinking for founders and teams looking to build stronger brands, improve execution and grow sustainably.",
+      "image_source": "https://images.pexels.com/photos/6120209/pexels-photo-6120209.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "dark": false,
+      "button_text": "",
+      "button_link": "",
+      "secondary_text": "",
+      "secondary_link": "",
+      "tags": ""
+    },
+    {
+      "key": "contact",
+      "eyebrow": "Start a project",
+      "title": "Tell us where you",
+      "accent": "want to grow.",
+      "description": "Marketplace management, software development, digital marketing or graphic designing — share your goals and let’s explore the right approach.",
+      "image_source": "",
+      "dark": false,
+      "button_text": "",
+      "button_link": "",
+      "secondary_text": "",
+      "secondary_link": "",
+      "tags": ""
+    }
+  ],
+  "Section": [
+    {
+      "key": "platforms",
+      "eyebrow": "Platforms we work with",
+      "title": "",
+      "description": "",
+      "button_text": "",
+      "button_link": "",
+      "sort_order": 0
+    },
+    {
+      "key": "about",
+      "eyebrow": "01 / About Sellveda",
+      "title": "One partner for your next stage of growth.",
+      "description": "We connect strategy, creativity, technology and performance. Whether you are launching a new business or scaling an established brand, our team aligns digital execution with your commercial goals.",
+      "button_text": "Meet Sellveda",
+      "button_link": "/about/",
+      "sort_order": 1
+    },
+    {
+      "key": "services",
+      "eyebrow": "02 / Our services",
+      "title": "Four ways to move your brand forward.",
+      "description": "Commerce, technology, marketing and design — connected by strategy, driven by your business goals. Choose one capability or bring them together.",
+      "button_text": "Explore all services",
+      "button_link": "/services/",
+      "sort_order": 2
+    },
+    {
+      "key": "industries",
+      "eyebrow": "03 / Industry expertise",
+      "title": "Different categories. One growth mindset.",
+      "description": "Cross-category experience across diverse eCommerce business models and product segments. Discover how we approach your industry.",
+      "button_text": "View all industries",
+      "button_link": "/industries/",
+      "sort_order": 3,
+      "note": "14 industries. One integrated digital growth partner."
+    },
+    {
+      "key": "why",
+      "eyebrow": "04 / Why Sellveda",
+      "title": "One partner. Multiple growth solutions.",
+      "description": "Business thinking and hands-on execution, together.",
+      "button_text": "",
+      "button_link": "",
+      "sort_order": 4
+    },
+    {
+      "key": "projects",
+      "eyebrow": "05 / Our work",
+      "title": "Work that speaks for itself.",
+      "description": "Explore selected projects, the challenges and the solutions delivered.",
+      "button_text": "View all projects",
+      "button_link": "/projects/",
+      "sort_order": 5
+    },
+    {
+      "key": "process",
+      "eyebrow": "06 / Our process",
+      "title": "From business challenge to digital growth.",
+      "description": "",
+      "button_text": "",
+      "button_link": "",
+      "sort_order": 6
+    },
+    {
+      "key": "audiences",
+      "eyebrow": "07 / Who we help",
+      "title": "Built for every stage of business.",
+      "description": "",
+      "button_text": "",
+      "button_link": "",
+      "sort_order": 7
+    },
+    {
+      "key": "insights",
+      "eyebrow": "08 / Insights",
+      "title": "Ideas to help your business grow.",
+      "description": "",
+      "button_text": "View all insights",
+      "button_link": "/insights/",
+      "sort_order": 8
+    },
+    {
+      "key": "testimonials",
+      "eyebrow": "Client voices",
+      "title": "Building partnerships. Creating impact.",
+      "description": "",
+      "button_text": "",
+      "button_link": "",
+      "sort_order": 9
+    },
+    {
+      "key": "cta",
+      "eyebrow": "Have a growth problem?",
+      "title": "We like difficult briefs.",
+      "description": "Tell us about your goals. We’ll explore where to start.",
+      "button_text": "Start a project",
+      "button_link": "/contact/",
+      "sort_order": 10
+    },
+    {
+      "key": "growth",
+      "eyebrow": "THE SELLVEDA GROWTH SYSTEM",
+      "title": "Growth, connected.",
+      "description": "From strategy to execution",
+      "button_text": "",
+      "button_link": "",
+      "sort_order": 11,
+      "note": "Illustrative service photography · not client work"
+    },
+    {
+      "key": "contact_form",
+      "eyebrow": "Project enquiry / 01",
+      "title": "A conversation starts here.",
+      "description": "Tell us about your brand and what you’re looking to achieve.",
+      "button_text": "Send project enquiry",
+      "button_link": "",
+      "sort_order": 12,
+      "note": "We use these details to respond to your project enquiry."
+    }
+  ],
+  "Platform": [
+    {
+      "title": "Amazon",
+      "image_source": "/platforms/amazon.svg",
+      "marketplace": true,
+      "sort_order": 0
+    },
+    {
+      "title": "Flipkart",
+      "image_source": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+      "marketplace": true,
+      "sort_order": 1
+    },
+    {
+      "title": "Meta",
+      "image_source": "/platforms/meta.svg",
+      "marketplace": false,
+      "sort_order": 2
+    },
+    {
+      "title": "Google Ads",
+      "image_source": "/platforms/google-ads.svg",
+      "marketplace": false,
+      "sort_order": 3
+    },
+    {
+      "title": "Shopify",
+      "image_source": "/platforms/shopify.svg",
+      "marketplace": false,
+      "sort_order": 4
+    },
+    {
+      "title": "Myntra",
+      "image_source": "https://www.google.com/s2/favicons?domain=myntra.com&sz=128",
+      "marketplace": true,
+      "sort_order": 5
+    },
+    {
+      "title": "Nykaa",
+      "image_source": "https://www.google.com/s2/favicons?domain=nykaa.com&sz=128",
+      "marketplace": true,
+      "sort_order": 6
+    },
+    {
+      "title": "Zepto",
+      "image_source": "https://www.google.com/s2/favicons?domain=zeptonow.com&sz=128",
+      "marketplace": true,
+      "sort_order": 7
+    },
+    {
+      "title": "Instamart",
+      "image_source": "https://www.google.com/s2/favicons?domain=swiggy.com&sz=128",
+      "marketplace": true,
+      "sort_order": 8
+    },
+    {
+      "title": "Blinkit",
+      "image_source": "https://www.google.com/s2/favicons?domain=blinkit.com&sz=128",
+      "marketplace": true,
+      "sort_order": 9
+    },
+    {
+      "title": "FirstCry",
+      "image_source": "https://www.google.com/s2/favicons?domain=firstcry.com&sz=128",
+      "marketplace": true,
+      "sort_order": 10
+    },
+    {
+      "title": "Purplle",
+      "image_source": "https://www.google.com/s2/favicons?domain=purplle.com&sz=128",
+      "marketplace": true,
+      "sort_order": 11
+    },
+    {
+      "title": "Meesho",
+      "image_source": "https://www.google.com/s2/favicons?domain=meesho.com&sz=128",
+      "marketplace": true,
+      "sort_order": 12
+    }
+  ],
+  "AboutPillar": [
+    {
+      "title": "Commerce",
+      "description": "Catalog quality, availability, pricing, advertising and profitable growth.",
+      "sort_order": 0
+    },
+    {
+      "title": "Technology",
+      "description": "Fast websites, custom applications and digital tools aligned with business goals.",
+      "sort_order": 1
+    },
+    {
+      "title": "Marketing",
+      "description": "Demand generation, performance measurement and continuous improvement.",
+      "sort_order": 2
+    },
+    {
+      "title": "Design",
+      "description": "Design and content that communicate value and drive action.",
+      "sort_order": 3
+    }
+  ],
+  "Benefit": [
+    {
+      "title": "Integrated capabilities",
+      "description": "Commerce, software, marketing and design in one place.",
+      "sort_order": 0
+    },
+    {
+      "title": "Business-focused strategy",
+      "description": "Priorities aligned with your commercial goals.",
+      "sort_order": 1
+    },
+    {
+      "title": "Creative & technical execution",
+      "description": "Ideas backed by practical implementation.",
+      "sort_order": 2
+    },
+    {
+      "title": "Data-driven marketing",
+      "description": "Performance informed by measurement.",
+      "sort_order": 3
+    },
+    {
+      "title": "Transparent communication",
+      "description": "Clear updates and collaborative execution.",
+      "sort_order": 4
+    },
+    {
+      "title": "Continuous optimization",
+      "description": "Learn, refine and improve over time.",
+      "sort_order": 5
+    }
+  ],
+  "ProcessStep": [
+    {
+      "title": "Discover",
+      "description": "Understand your business and objectives.",
+      "sort_order": 0
+    },
+    {
+      "title": "Strategize",
+      "description": "Develop a focused growth roadmap.",
+      "sort_order": 1
+    },
+    {
+      "title": "Execute",
+      "description": "Connect commerce, software, marketing and creative execution.",
+      "sort_order": 2
+    },
+    {
+      "title": "Optimize",
+      "description": "Measure, analyze and continuously improve.",
+      "sort_order": 3
+    }
+  ],
+  "Audience": [
+    {
+      "title": "Startups & small businesses",
+      "description": "Build your digital foundation.",
+      "link": "/services/web-development/",
+      "sort_order": 0
+    },
+    {
+      "title": "Established businesses",
+      "description": "Improve visibility and lead flow.",
+      "link": "/services/digital-marketing/",
+      "sort_order": 1
+    },
+    {
+      "title": "D2C & eCommerce brands",
+      "description": "Grow sales and operations.",
+      "link": "/services/marketplace-management/",
+      "sort_order": 2
+    },
+    {
+      "title": "Growing & enterprise teams",
+      "description": "Create a cohesive brand experience.",
+      "link": "/services/graphic-designing/",
+      "sort_order": 3
+    }
+  ],
+  "Industry": [
+    {
+      "title": "Baby & Childcare",
+      "slug": "baby-childcare",
+      "description": "Baby diapers, childcare and hygiene products.",
+      "group": "Care & wellness",
+      "focus": "Build trust through informative listings, dependable availability and repeat-purchase journeys.",
+      "featured": true,
+      "image_source": "/industries/baby-childcare-960.webp",
+      "sort_order": 0
+    },
+    {
+      "title": "Feminine & Adult Care",
+      "slug": "feminine-adult-care",
+      "description": "Feminine hygiene, adult care and personal wellness.",
+      "group": "Care & wellness",
+      "focus": "Communicate product benefits with sensitivity, clear information and accessible shopping experiences.",
+      "featured": false,
+      "image_source": "/industries/feminine-adult-care-960.webp",
+      "sort_order": 1
+    },
+    {
+      "title": "Beauty & Personal Care",
+      "slug": "beauty-personal-care",
+      "description": "Skincare, cosmetics, beauty and personal care.",
+      "group": "Care & wellness",
+      "focus": "Connect product education, compelling creative and conversion-focused digital campaigns.",
+      "featured": true,
+      "image_source": "/industries/beauty-personal-care-960.webp",
+      "sort_order": 2
+    },
+    {
+      "title": "Haircare",
+      "slug": "haircare",
+      "description": "Haircare, hair treatments and styling products.",
+      "group": "Care & wellness",
+      "focus": "Help shoppers discover the right routines with clear product positioning and content.",
+      "featured": false,
+      "image_source": "/industries/haircare-960.webp",
+      "sort_order": 3
+    },
+    {
+      "title": "Healthcare & Ayurveda",
+      "slug": "healthcare-ayurveda",
+      "description": "Ayurvedic healthcare, medical and preventive products, and eye care.",
+      "group": "Care & wellness",
+      "focus": "Prioritize clear product information, responsible claims and compliant digital communication.",
+      "featured": false,
+      "image_source": "/industries/healthcare-ayurveda-960.webp",
+      "sort_order": 4
+    },
+    {
+      "title": "Nutrition & Supplements",
+      "slug": "nutrition-supplements",
+      "description": "Vitamins, supplements, plant proteins and targeted nutrition.",
+      "group": "Care & wellness",
+      "focus": "Support informed shopping through transparent ingredients, product education and responsible messaging.",
+      "featured": false,
+      "image_source": "/industries/nutrition-supplements-960.webp",
+      "sort_order": 5
+    },
+    {
+      "title": "Food & FMCG",
+      "slug": "food-fmcg",
+      "description": "Food, confectionery and packaged consumer products.",
+      "group": "Everyday essentials",
+      "focus": "Align assortment, pricing, availability and discovery across retail and quick commerce.",
+      "featured": true,
+      "image_source": "/industries/food-fmcg-960.webp",
+      "sort_order": 6
+    },
+    {
+      "title": "Pet Care",
+      "slug": "pet-care",
+      "description": "Pet food and animal nutrition.",
+      "group": "Everyday essentials",
+      "focus": "Make product choices easier through clear information and repeat-purchase experiences.",
+      "featured": false,
+      "image_source": "/industries/pet-care-960.webp",
+      "sort_order": 7
+    },
+    {
+      "title": "Automotive & Mobility",
+      "slug": "automotive-mobility",
+      "description": "Automotive and motorcycle accessories.",
+      "group": "Home & technology",
+      "focus": "Translate technical specifications and product compatibility into easy-to-navigate shopping experiences.",
+      "featured": false,
+      "image_source": "/industries/automotive-mobility-960.webp",
+      "sort_order": 8
+    },
+    {
+      "title": "Home, Kitchen & Living",
+      "slug": "home-kitchen-living",
+      "description": "Home fragrance, kitchen tools, bedding, mattresses and home accessories.",
+      "group": "Home & technology",
+      "focus": "Build product discovery around lifestyle imagery, practical use cases, material details and purchasing needs.",
+      "featured": true,
+      "image_source": "/industries/home-kitchen-living-960.webp",
+      "sort_order": 9
+    },
+    {
+      "title": "Electronics & Technology",
+      "slug": "electronics-technology",
+      "description": "Data storage, gaming accessories, premium audio and consumer electronics.",
+      "group": "Home & technology",
+      "focus": "Make technical features, compatibility and value clear across storefronts and marketplaces.",
+      "featured": true,
+      "image_source": "/industries/electronics-technology-960.webp",
+      "sort_order": 14
+    },
+    {
+      "title": "Fashion & Lifestyle",
+      "slug": "fashion-lifestyle",
+      "description": "Apparel, clothing, women’s handbags and fashion accessories.",
+      "group": "Lifestyle & media",
+      "focus": "Bring collections to life through merchandising, creative campaigns and discovery-led shopping.",
+      "featured": true,
+      "image_source": "/industries/fashion-lifestyle-960.webp",
+      "sort_order": 11
+    },
+    {
+      "title": "Footwear",
+      "slug": "footwear",
+      "description": "Casual, formal, sports and lifestyle footwear.",
+      "group": "Lifestyle & media",
+      "focus": "Support product discovery and conversion with clear sizing, fit guidance and collection merchandising.",
+      "featured": false,
+      "image_source": "/industries/footwear-960.webp",
+      "sort_order": 12
+    },
+    {
+      "title": "Books & Publishing",
+      "slug": "books-publishing",
+      "description": "Books on demand and physical books.",
+      "group": "Lifestyle & media",
+      "focus": "Improve title discovery, catalog organization and direct-to-reader shopping experiences.",
+      "featured": false,
+      "image_source": "/industries/books-publishing-960.webp",
+      "sort_order": 13
+    }
+  ],
+  "Project": [
+    {
+      "title": "Roliin Premium PPF",
+      "slug": "roliin-premium-ppf",
+      "description": "A premium product-led website for an automotive paint protection film brand, built around product education, clarity, durability and e-warranty support.",
+      "client": "Roliin Films Private Limited",
+      "category": "Web Development",
+      "year": 2026,
+      "challenge": "Roliin needed a digital presence that could explain technical PPF benefits clearly while still feeling premium, modern and trustworthy for automotive buyers.",
+      "solution": "The website organizes the brand story around product benefits, anti-yellowing technology, material architecture, finish options and warranty support, using a clean automotive-focused experience.",
+      "results": "A clearer product journey that gives customers an easy way to understand the film, compare finishes and move toward product exploration or e-warranty registration.",
+      "image_source": "/projects/roliin-project.svg",
+      "link": "https://roliin.com/",
+      "sort_order": 0
+    },
+    {
+      "title": "Media Grade",
+      "slug": "media-grade",
+      "description": "A cinematic portfolio website for an automotive content studio showcasing video production, editing, social media management and selected work.",
+      "client": "Media Grade",
+      "category": "Web Development",
+      "year": 2026,
+      "challenge": "Media Grade needed an online portfolio that could communicate its automotive niche immediately and make visual work the center of the experience.",
+      "solution": "The site was structured around cinematic presentation, service clarity, brand collaborations, project showcases and testimonials while keeping contact paths simple.",
+      "results": "A focused digital portfolio that presents Media Grade as a specialist automotive content partner and gives prospects a direct view of its creative capabilities.",
+      "image_source": "/projects/mediagrade-project.svg",
+      "link": "https://www.mediagrade.in/",
+      "sort_order": 1
+    }
+  ],
+  "Article": [
+    {
+      "title": "Build a repeatable marketplace growth system",
+      "slug": "marketplace-growth",
+      "description": "Align catalog, inventory, advertising and profitability.",
+      "category": "Marketplace",
+      "body": "Fix the foundations\nReview product availability, listing quality and pricing before increasing ad spend.\n\nMeasure SKU economics\nMonitor revenue, fees, returns and advertising costs to understand contribution.\n\nOptimize consistently\nReview performance by SKU and channel, prioritize high-impact issues and test improvements.",
+      "image_source": "https://images.pexels.com/photos/7289725/pexels-photo-7289725.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sort_order": 0
+    },
+    {
+      "title": "How to generate more qualified leads",
+      "slug": "qualified-leads",
+      "description": "Connect campaign targeting, landing pages and sales qualification.",
+      "category": "Digital marketing",
+      "body": "Define a qualified lead\nAgree on audience, budget, business need and sales readiness with your sales team.\n\nBuild a relevant landing page\nMatch the campaign promise to the page, show relevant proof and offer a clear next step.\n\nMeasure business outcomes\nTrack accepted leads and won clients alongside form submissions, then refine campaigns.",
+      "image_source": "https://images.pexels.com/photos/7970815/pexels-photo-7970815.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sort_order": 1
+    },
+    {
+      "title": "Shopify or WooCommerce: which fits your business?",
+      "slug": "shopify-vs-woocommerce",
+      "description": "Evaluate the platform against your team, budget and operational needs.",
+      "category": "Software Development",
+      "body": "Start with your operating model\nMap your product catalog, checkout, payment and fulfillment requirements before choosing a platform.\n\nCompare ownership and effort\nA hosted platform can reduce infrastructure work. A self-managed store can offer additional flexibility but needs maintenance.\n\nPlan for growth\nEstimate the total cost of themes, apps, integrations, support and ongoing optimization before committing.",
+      "image_source": "https://images.pexels.com/photos/26150604/pexels-photo-26150604.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sort_order": 2
+    },
+    {
+      "title": "Build a visual identity that works across channels",
+      "slug": "consistent-brand-design",
+      "description": "Connect brand guidelines, product visuals and campaign creative into one consistent system.",
+      "category": "Graphic Designing",
+      "body": "Define the visual foundation\nDocument typography, colour, imagery and layout rules so your team can communicate consistently.\n\nDesign for the channel\nAdapt the same visual identity to website banners, marketplace listings, social media and advertising without losing recognition.\n\nMake creative repeatable\nBuild reusable templates and review them against campaign goals, readability and customer response.",
+      "image_source": "https://images.pexels.com/photos/9617889/pexels-photo-9617889.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sort_order": 3
+    }
+  ],
+  "Service": [
+    {
+      "title": "Marketplace Management",
+      "slug": "marketplace-management",
+      "description": "We connect channel strategy with hands-on execution: onboarding, listings, advertising, pricing, availability and profitability tracking across marketplaces and quick commerce.",
+      "summary": "Turn marketplace presence into sustainable growth with smarter listings, advertising, inventory planning and quick-commerce execution.",
+      "promise": "From shelf to scale.",
+      "tags": "Account management\nQuick commerce\nMarketplace ads",
+      "bullets": "Account onboarding & management\nListing SEO & catalog optimization\nMarketplace advertising\nInventory & availability planning\nPricing & promotion strategy\nRevenue & profitability analytics",
+      "expertise_title": "Grow where your customers shop.",
+      "expertise_copy": "Channel selection, launch planning and execution are tailored to your category, stock readiness and commercial goals.",
+      "expertise": "Amazon\nFlipkart\nMyntra\nNykaa\nZepto\nInstamart\nBlinkit\nFirstCry\nPurplle\nMeesho",
+      "challenges": "Poor product availability\nInefficient advertising\nInconsistent listings and SKU profitability",
+      "faq": "Which marketplaces do you support? | Amazon, Flipkart, Meesho, Myntra, Nykaa, FirstCry, Purplle, Blinkit, Zepto and Instamart. Channel selection depends on your category and objectives.\nCan you manage existing accounts? | Yes, we begin with account, catalog, inventory and performance diagnostics.",
+      "growth_label": "Marketplace",
+      "growth_title": "Make every listing work harder.",
+      "growth_description": "Connect marketplaces and quick commerce.",
+      "growth_actions": "Catalog & account management\nInventory and pricing strategy\nMarketplace advertising",
+      "icon": "▤",
+      "image_source": "https://images.pexels.com/photos/7289732/pexels-photo-7289732.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sort_order": 0
+    },
+    {
+      "title": "Software Development",
+      "slug": "web-development",
+      "description": "We design and develop websites, web applications and digital tools that connect user experience, technical performance and business workflows.",
+      "summary": "Transform business ideas into fast, intuitive websites, custom applications and connected digital tools that work for your business.",
+      "promise": "Build beyond the ordinary.",
+      "tags": "Websites\nCustom software\nIntegrations",
+      "bullets": "Next.js & React\nBusiness websites\nCustom web applications\nCustom dashboards\nCMS integrations\nPerformance optimization",
+      "expertise_title": "Build software around your business.",
+      "expertise_copy": "We scope technology, integrations and user experience around your business workflows and requirements.",
+      "expertise": "Business websites\nWeb applications\nCustom dashboards\nLanding pages\nCMS integrations\nPerformance & SEO",
+      "challenges": "Outdated digital experiences\nManual workflows and disconnected tools\nSlow websites and unreliable applications",
+      "faq": "Can you rebuild an existing website? | Yes. We review content, URLs and technical requirements before recommending a migration.\nCan you build custom business tools? | We can scope web applications, dashboards and integrations based on your workflow and technical requirements.",
+      "growth_label": "Software",
+      "growth_title": "Build digital products that work.",
+      "growth_description": "Connect technology with business workflows.",
+      "growth_actions": "Websites and web applications\nCustom dashboards and integrations\nPerformance and user experience",
+      "icon": "</>",
+      "image_source": "https://images.pexels.com/photos/7988114/pexels-photo-7988114.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sort_order": 1
+    },
+    {
+      "title": "Digital Marketing",
+      "slug": "digital-marketing",
+      "description": "Performance-led acquisition, optimization and reporting across paid and organic channels.",
+      "summary": "Reach the right audiences, turn interest into action and refine every campaign with performance insights across paid and organic channels.",
+      "promise": "Make attention count.",
+      "tags": "Paid media\nSEO\nAnalytics",
+      "bullets": "Meta Ads\nGoogle Ads\nSEO\nSocial media",
+      "expertise_title": "Reach the right audience.",
+      "expertise_copy": "Campaign planning, channel selection and measurement are aligned with your audience and commercial goals.",
+      "expertise": "Meta Ads\nGoogle Ads\nSEO\nSocial media\nCampaign testing\nAnalytics & reporting",
+      "challenges": "Unclear return on ad spend\nLow-quality leads\nDisconnected campaign reporting",
+      "faq": "Do you manage Google and Meta campaigns? | Yes, campaign scope and channel mix are agreed after reviewing the business goals.\nDo you guarantee results? | No. We agree on measurable objectives and optimize based on performance.",
+      "growth_label": "Marketing",
+      "growth_title": "Build demand with purpose.",
+      "growth_description": "Align acquisition with commercial goals.",
+      "growth_actions": "Google and Meta campaigns\nSEO and audience testing\nMeasurement and optimization",
+      "icon": "◉",
+      "image_source": "https://images.pexels.com/photos/3183174/pexels-photo-3183174.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sort_order": 2
+    },
+    {
+      "title": "Graphic Designing",
+      "slug": "graphic-designing",
+      "description": "Commercial design systems for brand, marketplace, social and advertising.",
+      "summary": "Bring your brand to life with distinctive visual identities, compelling product creatives and consistent design across every touchpoint.",
+      "promise": "Designed to make an impact.",
+      "tags": "Brand identity\nProduct creative\nCampaign design",
+      "bullets": "Brand identity\nA+ content\nAd creative\nSocial design",
+      "expertise_title": "Create a consistent visual experience.",
+      "expertise_copy": "Creative work is tailored to your brand guidelines, audience and the channels where it will appear.",
+      "expertise": "Brand identity\nProduct imagery\nA+ content\nSocial creatives\nAd creatives\nStorefront graphics",
+      "challenges": "Inconsistent visual identity\nCreative bottlenecks\nWeak product presentation",
+      "faq": "Can you work with existing brand guidelines? | Yes, we can create within established guidelines or scope a new identity.\nDo you create marketplace content? | Yes, product imagery, A+ content and storefront creative can be scoped.",
+      "growth_label": "Design",
+      "growth_title": "Make every visual communicate.",
+      "growth_description": "Create consistent, purposeful brand design.",
+      "growth_actions": "Brand identity and visual systems\nProduct and marketplace creative\nCampaign and social media design",
+      "icon": "✳",
+      "image_source": "https://images.pexels.com/photos/9617887/pexels-photo-9617887.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sort_order": 3
+    }
+  ],
+  "FormField": [
+    {
+      "key": "name",
+      "label": "Your name",
+      "placeholder": "Enter your name",
+      "field_type": "text",
+      "required": true,
+      "sort_order": 0
+    },
+    {
+      "key": "email",
+      "label": "Business email",
+      "placeholder": "name@company.com",
+      "field_type": "email",
+      "required": true,
+      "sort_order": 1
+    },
+    {
+      "key": "phone",
+      "label": "Phone / WhatsApp",
+      "placeholder": "Your contact number",
+      "field_type": "tel",
+      "required": true,
+      "sort_order": 2
+    },
+    {
+      "key": "company",
+      "label": "Company / Brand name",
+      "placeholder": "Enter your brand name",
+      "field_type": "text",
+      "required": true,
+      "sort_order": 3
+    },
+    {
+      "key": "website",
+      "label": "Company website",
+      "placeholder": "https://www.yourwebsite.com",
+      "field_type": "url",
+      "required": false,
+      "sort_order": 4
+    },
+    {
+      "key": "service",
+      "label": "Service required",
+      "placeholder": "",
+      "field_type": "service",
+      "required": true,
+      "sort_order": 5
+    },
+    {
+      "key": "message",
+      "label": "Tell us about your requirements",
+      "placeholder": "Briefly describe your business, current challenges and what you want to achieve.",
+      "field_type": "textarea",
+      "required": true,
+      "sort_order": 6
+    }
+  ]
+}

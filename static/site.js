@@ -1,0 +1,7 @@
+document.addEventListener("DOMContentLoaded",()=>{
+const menu=document.querySelector(".menu"),nav=document.querySelector("#navigation");
+if(menu&&nav)menu.addEventListener("click",()=>{const open=menu.getAttribute("aria-expanded")!=="true";menu.setAttribute("aria-expanded",String(open));nav.classList.toggle("open",open)});
+const tabs=[...document.querySelectorAll("[data-growth-tab]")];
+tabs.forEach(tab=>tab.addEventListener("click",()=>{const i=tab.dataset.growthTab;tabs.forEach(t=>t.setAttribute("aria-pressed",String(t===tab)));document.querySelectorAll("[data-growth-photo]").forEach(p=>p.hidden=p.dataset.growthPhoto!==i);document.querySelectorAll("[data-growth-icon]").forEach(p=>p.hidden=p.dataset.growthIcon!==i);document.querySelectorAll("[data-growth-detail]").forEach(p=>p.hidden=p.dataset.growthDetail!==i)}));
+});
+document.addEventListener("DOMContentLoaded",()=>{const b=document.querySelector(".sv-marquee-toggle"),w=document.querySelector(".sv-marquee-window");if(b&&w)b.addEventListener("click",()=>{const paused=w.dataset.paused!=="true";w.dataset.paused=String(paused);b.textContent=paused?"▶":"Ⅱ";b.setAttribute("aria-label",paused?"Play platform scrolling":"Pause platform scrolling")})});

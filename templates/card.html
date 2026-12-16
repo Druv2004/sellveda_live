@@ -1,0 +1,18 @@
+<article class="card card-{{key}}">{% if item.image_url %}<img class="card-photo" src="{{item.image_url}}"
+        alt="{{item.title}}" loading="lazy">{% endif %}<div class="card-body">{% if key == 'projects' or key ==
+        'insights' %}<p class="kicker">{{item.category}}{% if key == 'projects' %} · {{item.year}}{% endif %}</p>{% else
+        %}<span class="number">{{forloop.counter|stringformat:"02d"}}</span>{% endif %}<h3>{{item.title}}</h3>{% if key
+        == 'services' %}<strong>{{item.promise}}</strong>
+        <p>{{item.summary}}</p>
+        <div class="tags">{% for t in item.tag_list %}<span>{{t}}</span>{% endfor %}</div>{% else %}<p>
+            {{item.description}}</p>{% endif %}{% if key == 'industries' and page.key == 'industries' %}<p
+            class="focus">{{item.focus}}</p>{% endif %}{% if key == 'testimonials' %}<p>{{item.author}} ·
+            {{item.company}}</p>{% endif %}<div class="card-links">{% if key == 'services' %}<a class="text-link"
+                href="{% url 'services_detail' item.slug %}">Explore service ↗</a>{% elif key == 'projects' %}<a
+                class="text-link" href="{% url 'projects_detail' item.slug %}">View project ↗</a>{% elif key ==
+            'insights' %}<a class="text-link" href="{% url 'insights_detail' item.slug %}">Read insight ↗</a>{% elif key
+            == 'industries' %}<a class="text-link" href="{{item.link|default:'/contact/'}}">Discuss your brand ↗</a>{%
+            endif %}{% if item.link and key != 'industries' %}<a class="text-link" href="{{item.link}}">{% if key ==
+                'projects' %}Visit website{% else %}Explore{% endif %} ↗</a>{% endif %}</div>
+    </div>
+</article>
