@@ -1,4 +1,13 @@
-{% load static %}<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{% firstof page.seo_title page_title page.title site.seo_title "Sellveda" %}</title><meta name="description" content="{% firstof page.seo_description item.seo_description site.seo_description %}">{% if site.favicon %}<link rel="icon" href="{{site.favicon.url}}">{% endif %}<link rel="stylesheet" href="{% static 'site.css' %}"><link rel="stylesheet" href="{% static 'original-design.css' %}"><link rel="stylesheet" href="{% static 'design-parity.css' %}">
+{% load static %}<!doctype html><html lang="en"><head><meta charset="utf-8">
+    <!-- Website Favicon -->
+<link rel="icon" type="image/png"
+      href="{% static 'favicon.png' %}">
+
+<link rel="shortcut icon"
+      href="{% static 'favicon.png' %}">
+
+<link rel="apple-touch-icon"
+      href="{% static 'favicon.png' %}"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{% firstof page.seo_title page_title page.title site.seo_title "Sellveda" %}</title><meta name="description" content="{% firstof page.seo_description item.seo_description site.seo_description %}">{% if site.favicon %}<link rel="icon" href="{{site.favicon.url}}">{% endif %}<link rel="stylesheet" href="{% static 'site.css' %}"><link rel="stylesheet" href="{% static 'original-design.css' %}"><link rel="stylesheet" href="{% static 'design-parity.css' %}">
     <link rel="stylesheet" href="{% static 'project-banner-fill.css' %}"><script defer src="{% static 'site.js' %}"></script></head><body>
 <header class="header sv-site-nav"><div class="container-shell nav"><a href="/"><img class="logo" src="{{site.logo_url}}" alt="{{site.name}}"></a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Toggle navigation"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><nav id="navigation">{% for n in navigation %}{% if n.show_header %}<a href="{{n.link}}" {% if request.path == n.link %}aria-current="page"{% endif %}>{{n.label}}</a>{% endif %}{% endfor %}{% if site.header_button_text and site.header_button_link %}<a class="btn" href="{{site.header_button_link}}">{{site.header_button_text}} ↗</a>{% endif %}</nav></div></header>
 <main>{% block content %}{% endblock %}</main>
