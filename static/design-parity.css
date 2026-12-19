@@ -105,3 +105,90 @@ h1,h2,h3,p,ul,figure{margin:0}ul{padding:0;list-style:none}button{background:non
 @media(prefers-reduced-motion:reduce){.sv-marquee-track{animation:none!important}.sv-marquee-window{overflow-x:auto;mask-image:none}}
 
 .parity-footer-logo{height:56px;width:auto;background:white;padding:8px 12px;border-radius:8px}.sv-footer h2{margin:16px 0}.sv-footer{padding-bottom:25px}.sv-cta h2{margin:0}.sv-cta p{margin-top:12px}.sv-cta .sv-kicker{margin:0 0 15px}.sv-site-nav .nav a[aria-current]{border-bottom:0;position:relative}.sv-site-nav .nav a[aria-current]:after{content:"";position:absolute;bottom:-7px;left:0;right:0;height:2px;background:#207080}.sv-hero h1 em{white-space:nowrap}@media(max-width:767px){.sv-hero h1 em{white-space:normal}}
+
+/* Global project enquiry section */
+
+.shared-enquiry {
+    padding: clamp(32px, 5vw, 80px) 0;
+    scroll-margin-top: 85px;
+}
+
+.shared-enquiry .sv-contact-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+    align-items: center;
+    gap: clamp(24px, 4vw, 64px);
+}
+
+.shared-enquiry .enquiry-heading {
+    margin: 0;
+    font-size: clamp(2.65rem, 4.7vw, 4.8rem);
+    font-weight: 800;
+    line-height: 1.01;
+    letter-spacing: -.065em;
+    color: #0b1e3a;
+}
+
+.shared-enquiry .enquiry-heading em {
+    display: block;
+    font-style: normal;
+    color: #207080;
+}
+
+.shared-enquiry .contact-channels {
+    margin-top: 32px;
+    overflow-wrap: anywhere;
+}
+
+.shared-enquiry .form-panel {
+    background: #ffffff;
+    border: 1px solid #cfe0e5;
+    border-radius: 24px;
+    padding: clamp(20px, 3vw, 40px);
+    width: 100%;
+    min-width: 0;
+}
+
+.shared-enquiry .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.shared-enquiry .form-grid .wide {
+    grid-column: 1 / -1;
+}
+
+.shared-enquiry .sv-field {
+    width: 100%;
+    min-height: 48px;
+}
+
+.shared-enquiry textarea.sv-field {
+    min-height: 140px;
+    resize: vertical;
+}
+
+@media (max-width: 900px) {
+
+    .shared-enquiry .sv-contact-hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .shared-enquiry .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shared-enquiry .enquiry-heading {
+        font-size: clamp(2.25rem, 9vw, 3.3rem);
+    }
+
+    .shared-enquiry .form-panel {
+        padding: 18px;
+    }
+
+}
