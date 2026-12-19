@@ -5,6 +5,19 @@
 
 <link rel="shortcut icon"
       href="{% static 'favicon.png' %}">
+<script>
+!function(w,d,s,u){
+  if(w.oaiq)return;
+  var q=function(){q.q.push(arguments)};
+  q.q=[];w.oaiq=q;
+  var j=d.createElement(s);j.async=1;j.src=u;
+  var f=d.getElementsByTagName(s)[0];
+  f.parentNode.insertBefore(j,f);
+}(window,document,"script",
+  "https://bzrcdn.openai.com/sdk/oaiq.min.js");
+oaiq("init",{pixelId:"NpHS2PH2DEpY9FW1ZpLVzh",debug:true});
+</script>
+
 
 <link rel="apple-touch-icon"
       href="{% static 'favicon.png' %}"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{% firstof page.seo_title page_title page.title site.seo_title "Sellveda" %}</title><meta name="description" content="{% firstof page.seo_description item.seo_description site.seo_description %}">{% if site.favicon %}<link rel="icon" href="{{site.favicon.url}}">{% endif %}<link rel="stylesheet" href="{% static 'site.css' %}"><link rel="stylesheet" href="{% static 'original-design.css' %}"><link rel="stylesheet" href="{% static 'design-parity.css' %}">
